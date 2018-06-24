@@ -24,6 +24,7 @@ GND | BLK | Ground | optional*
 ### SD Card
 
 SD Card connector is on the bottom side of OpenLog. Use a preformatted SD-Card!
+* Micro SD Card form factor
 * 64MB - 64GB
 * FAT16 or FAT32 formatted
 
