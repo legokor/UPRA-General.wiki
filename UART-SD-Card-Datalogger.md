@@ -67,10 +67,11 @@ Line | Parameter | Implemented
 Example for _config.cfg_:
 
 ```
-115200
-temperature.csv
-Temperature Logger
-13
+115200[LF]
+temperature.csv[LF]
+Temperature Logger[LF]
+13[LF]
+
 ```
 * set **BaudRate** to _115200_
 * set **LogFile name** to _temperature.csv_
