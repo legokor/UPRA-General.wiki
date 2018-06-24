@@ -63,6 +63,7 @@ Line | Parameter | Implemented
 4 | Terminator Character* | no
 
 *Terminator Character should be given as ASCII Code in decimal (int) format
+**All lines containing configuration data must end with `[LF]` (New Line)
 
 Example for _config.cfg_:
 
