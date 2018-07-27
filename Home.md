@@ -6,3 +6,5 @@ Here you can find the short definitions of the project and the subsystems.
 ## Debug and Test Tools
 * ### [GPS Simulator](https://github.com/legokor/UPRA-doksik/wiki/GPS-Simulator)
 * ### UPRA BUS Analizer
+## External Components
+* ### [SD-Logger](https://github.com/legokor/UPRA-SD-logger/wiki/UART-SD-Card-Datalogger)
